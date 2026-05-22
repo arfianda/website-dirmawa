@@ -1,0 +1,6 @@
+{
+  "name": "Kemahasiswaan Pelita Bangsa",
+  "description": "Portal Resmi Direktorat Kemahasiswaan Universitas Pelita Bangsa untuk layanan beasiswa, prestasi, alumni, kegiatan, dan organisasi mahasiswa (UKM).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
